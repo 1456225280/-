@@ -1,0 +1,5 @@
+{
+  "name": "Elemental Weather Cards",
+  "description": "A visually stunning collection of animated weather cards demonstrating Sun, Rain, Snow, and Wind effects using React and Tailwind CSS.",
+  "requestFramePermissions": []
+}
